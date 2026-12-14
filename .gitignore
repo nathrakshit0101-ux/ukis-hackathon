@@ -1,0 +1,54 @@
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated training and inference outputs
+/runs/
+/yolo11n.pt
+/intelligence/runs/
+/intelligence/outputs/
+/intelligence/artifacts/
+
+# Dataset files
+/intelligence/data/interim/
+/intelligence/data/raw/
+/intelligence/data/processed/
+/intelligence/data/incoming/
+
+# Local audit archives
+/VanDrishti_Compact_Audit.zip
+/VanDrishti_Intelligence_Audit.zip
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Backup and superseded scripts
+/intelligence/scripts/*.backup
+/intelligence/scripts/*_previous.py
+/intelligence/scripts/*.pre_incremental_backup
+/intelligence/reports/*.backup
+
+# Excluded NRSC / FSI work
+/intelligence/scripts/*nrsc*
+/intelligence/scripts/*fsi*
+/intelligence/reports/*fsi*
+/intelligence/reports/*nrsc*
+/intelligence/docs/nrsc_historical_fire_density.md

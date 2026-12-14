@@ -1,0 +1,31 @@
+{
+  "audit_timestamp_utc": "2026-12-05T19:46:55.016662+00:00",
+  "dataset": "Boreal Forest Fire Subset A",
+  "split": "held-out test",
+  "checkpoint": "intelligence/artifacts/boreal_smoke_yolo/boreal_smoke_yolo11n/weights/best.pt",
+  "image_count": 841,
+  "images_without_labels": 0,
+  "ground_truth_boxes": 828,
+  "predicted_boxes": 940,
+  "matched_boxes_at_iou_0_50": 762,
+  "unmatched_predictions": 178,
+  "unmatched_ground_truth": 66,
+  "precision_at_iou_0_50": 0.8106382978723404,
+  "recall_at_iou_0_50": 0.9202898550724637,
+  "mean_matched_iou": 0.8312625247105973,
+  "median_matched_iou": 0.8521802836948376,
+  "mean_area_ratio": 1.0752017115614054,
+  "median_area_ratio": 1.0509139911090593,
+  "area_ratio_over_1_5_count": 25,
+  "area_ratio_over_2_count": 0,
+  "area_ratio_over_1_5_fraction": 0.03280839895013123,
+  "mean_matched_confidence": 0.7541454703867279,
+  "settings": {
+    "imgsz": 320,
+    "confidence": 0.25,
+    "nms_iou": 0.7,
+    "matching_iou": 0.5,
+    "device": "CPU"
+  },
+  "interpretation_warning": "Area ratio above 1.5 is a screening flag, not proof of over-detection. Annotation boundaries and irregular smoke plumes affect box geometry. This is a diagnostic audit, not a replacement for the original held-out evaluation."
+}

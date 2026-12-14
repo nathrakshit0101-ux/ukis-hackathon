@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-06T07:16:38.605203+00:00",
+  "dataset": "Boreal Forest Fire Subset A",
+  "split": "validation",
+  "checkpoint": "intelligence/artifacts/boreal_smoke_yolo/boreal_smoke_yolo11n/weights/best.pt",
+  "matched_boxes": 762,
+  "mean_iou": 0.8312625393700788,
+  "median_iou": 0.8521805,
+  "mean_width_ratio": 1.008360501312336,
+  "median_width_ratio": 1.0101710000000002,
+  "mean_height_ratio": 1.0631479790026246,
+  "median_height_ratio": 1.0495805,
+  "mean_area_ratio": 1.0752017139107612,
+  "median_area_ratio": 1.0509140000000001,
+  "mean_normalized_center_offset": 0.06531958136482939,
+  "width_ratio_over_1_5": 1,
+  "height_ratio_over_1_5": 1,
+  "area_ratio_over_1_5": 25,
+  "settings": {
+    "imgsz": 320,
+    "confidence": 0.25,
+    "nms_iou": 0.7,
+    "matching_iou": 0.5,
+    "device": "CPU"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "project": "VanDrishti AI",
+  "record_type": "drone_visual_detection",
+  "required_fields": [
+    "detection_id",
+    "image_name",
+    "model_id",
+    "detected_class",
+    "confidence",
+    "bounding_box",
+    "inference_timestamp",
+    "verification_status"
+  ],
+  "fields": {
+    "detection_id": "Unique detection record identifier",
+    "image_name": "Source image filename",
+    "model_id": "uavs_ffdb_fire_yolo11n or boreal_smoke_yolo11n",
+    "detected_class": "fire or smoke",
+    "confidence": "Model-specific confidence between 0 and 1",
+    "bounding_box": {
+      "format": "xyxy",
+      "coordinate_space": "original_image_pixels",
+      "values": ["x_min", "y_min", "x_max", "y_max"]
+    },
+    "image_width": "Original image width in pixels",
+    "image_height": "Original image height in pixels",
+    "inference_timestamp": "ISO 8601 timestamp",
+    "verification_status": "UNVERIFIED_CANDIDATE"
+  },
+  "rules": {
+    "fire_and_smoke_confidence_must_not_be_combined": true,
+    "detections_are_not_confirmed_incidents": true,
+    "original_image_must_be_preserved": true,
+    "no_detection_does_not_prove_absence": true,
+    "ground_verification_required_for_confirmation": true
+  }
+}
